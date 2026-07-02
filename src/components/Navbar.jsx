@@ -1,11 +1,12 @@
 import React, { useState } from "react";
 import "./Navbar.css";
+import logo from "../assets/logo.png"
 
 const NAV_LINKS = [
-    { label: "Etusivu", href: "#etusivu" },
-    { label: "Musiikki", href: "#musiikki" },
-    { label: "Jäsenet", href: "#jasenet" },
-    { label: "Yhteystiedot", href: "#yhteystiedot" },
+    { label: "Home", href: "#home" },
+    { label: "Members", href: "#members" },
+    { label: "Music", href: "#music" },
+    { label: "Contact", href: "#contact" },
 ];
 
 function Navbar (){
@@ -17,7 +18,9 @@ function Navbar (){
     return (
         <nav className="navbar">
             <a href="#etusivu" className="navbar-logo" onClick={closeMenu}>
-                ESTERIAL
+                <div className="nav-logo">
+                    <img src={logo} alt="navbar-logo"></img>
+                </div>
             </a>
 
             <button
