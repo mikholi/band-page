@@ -1,11 +1,12 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Navbar.css";
 import logo from "../assets/logo.png"
 
 const NAV_LINKS = [
     { label: "Home", href: "#home" },
     { label: "Members", href: "#members" },
-    { label: "Music", href: "#music" },
+    { label: "Music", to: "/music" },
     { label: "Contact", href: "#contact" },
 ];
 
@@ -17,11 +18,11 @@ function Navbar (){
 
     return (
         <nav className="navbar">
-            <a href="#etusivu" className="navbar-logo" onClick={closeMenu}>
+            <Link to="/" className="navbar-logo" onClick={closeMenu}>
                 <div className="nav-logo">
                     <img src={logo} alt="navbar-logo"></img>
                 </div>
-            </a>
+            </Link>
 
             <button
                 className={`hamburger ${menuOpen ? 'open' : ''}`}
@@ -36,10 +37,16 @@ function Navbar (){
 
             <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
                 {NAV_LINKS.map((link) => (
-                    <li key={link.href}>
-                        <a href={link.href} onClick={closeMenu}>
-                            {link.label}
-                        </a>
+                    <li key={link.to ?? link.href}>
+                        {link.to ? (
+                            <Link to={link.to} onClick={closeMenu}>
+                                {link.label}
+                            </Link>
+                        ) : (
+                            <a href={link.href} onClick={closeMenu}>
+                                {link.label}
+                            </a>
+                        )}
                     </li>
                 ))}
             </ul>
