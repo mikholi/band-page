@@ -26,8 +26,8 @@ function MusicPlayer() {
     const playNext = () => setCurrentTrack((i) => (i + 1) % TRACKS.length);
 
     return (
-        <div className="container">
-            <h1 className="player-title">OUR DEBUT ALBUM</h1>
+        <div className="container-musicplayer">
+            <h1 className="player-title">Our debut album "LEGEND OF ESTERIAL, PT 1", now available for streaming!</h1>
             <img className="album-cover" src={albumcover}></img>
             <H5AudioPlayer
                 key={currentTrack}

@@ -1,13 +1,14 @@
 import React from "react";
 import "./Hero.css"
 import bandPose from "../assets/band_pose.png"
+import logo from "../assets/logo.png"
 
 
 function Hero () {
 
     return (
-        <div className="band-picture">
-            tähän kuva
+        <div className="container">
+            <img className="logo" src={logo}></img>
         </div>
     )
 }
