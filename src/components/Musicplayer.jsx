@@ -12,7 +12,7 @@ const TRACKS = [
     {title: "Words in The Wind", src: "/Words in the Wind.mp3"},
     {title: "The Seeking", src: "/The Seeking.mp3"},
     {title: "The Trial", src:"/The Trial.mp3"},
-    {title: "Warrior's Cry", src:"/Warrior's Cry"},
+    {title: "Warrior's Cry", src:"/WarriorsCry.mp3"},
     {title: "Dwarves of Teramdir", src:"/Dwarves of the Teramdir.mp3"},
     {title: "The Final Battle", src: "/The Final Battle.mp3"},
     {title: "Victorious", src:"/Victorious.mp3"},
