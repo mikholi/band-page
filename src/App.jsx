@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import MusicPlayer from './components/Musicplayer'
+import Band from './components/Band'
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
     <Routes>
       <Route path="/" element={<Hero />} />
       <Route path="/music" element={<MusicPlayer />} />
+      <Route path="/band" element={<Band />} />
     </Routes>
     </>
   )

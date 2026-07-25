@@ -9,6 +9,7 @@ function Hero () {
     return (
         <div className="container">
             <img className="logo" src={logo}></img>
+            <img className="band-pose" src={bandPose}></img>
         </div>
     )
 }
