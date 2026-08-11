@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import Hero from './components/Hero'
+import Home from './components/Home'
 import Navbar from './components/Navbar'
 import MusicPlayer from './components/Musicplayer'
 import Band from './components/Band'
@@ -11,7 +11,7 @@ function App() {
     <>
     <Navbar />
     <Routes>
-      <Route path="/" element={<Hero />} />
+      <Route path="/" element={<Home />} />
       <Route path="/music" element={<MusicPlayer />} />
       <Route path="/band" element={<Band />} />
     </Routes>

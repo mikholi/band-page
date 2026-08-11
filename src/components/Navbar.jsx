@@ -4,10 +4,9 @@ import "./Navbar.css";
 import logo from "../assets/logo.png"
 
 const NAV_LINKS = [
-    { label: "Home", href: "#home" },
+    { label: "Home", href: "/" },
     { label: "Members", href: "/band" },
     { label: "Music", to: "/music" },
-    { label: "Contact", href: "#contact" },
 ];
 
 function Navbar (){

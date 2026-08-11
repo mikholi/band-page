@@ -4,7 +4,7 @@ import bandPose from "../assets/band_pose.png"
 import logo from "../assets/logo.png"
 
 
-function Hero () {
+function Home () {
 
     return (
         <div className="container">
@@ -15,4 +15,4 @@ function Hero () {
 }
 
 
-export default Hero
+export default Home
