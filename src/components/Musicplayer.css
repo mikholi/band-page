@@ -6,6 +6,15 @@
     flex-direction: column;
     align-items: center;
     gap: 1.5rem;
+    
+}
+
+.container {
+    background-image: url("../assets/wallpaper.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    scroll-behavior: smooth;
 }
 
 

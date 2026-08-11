@@ -1,15 +1,15 @@
 import React from "react";
-import "./Hero.css"
+import "./Home.css"
 import bandPose from "../assets/band_pose.png"
-import logo from "../assets/logo.png"
+
 
 
 function Home () {
 
     return (
         <div className="container">
-            <img className="logo" src={logo}></img>
             <img className="band-pose" src={bandPose}></img>
+            <div className="band-description">In the times of darken times of Esterial...</div>
         </div>
     )
 }
