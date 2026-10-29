@@ -1,0 +1,29 @@
+.container {
+    background-image: url("../assets/wallpaper.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    scroll-behavior: smooth;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.members img {
+    width: 100%;
+    aspect-ratio: 1 /1;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+    transition: transform 0.3s ease;
+}
