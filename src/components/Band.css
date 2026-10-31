@@ -9,6 +9,15 @@
 }
 
 
+.members-title {
+    font-family: "Cinzel", "Georgia", serif;
+    color: #d4af37;
+    letter-spacing: 0.1em;
+    text-align: center;
+    font-size: 30px;
+}
+
+
 
 .members {
     display: grid;
@@ -26,4 +35,8 @@
     border-radius: 12px;
     display: block;
     transition: transform 0.3s ease;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+    
 }
