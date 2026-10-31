@@ -31,16 +31,22 @@ function MusicPlayer() {
             <h1 className="player-title">Our debut album "LEGEND OF ESTERIAL, PT 1", now available for streaming!</h1>
             <img className="album-cover" src={albumcover}></img>
             <H5AudioPlayer
-                key={currentTrack}
                 className="embed-player"
                 src={TRACKS[currentTrack].src}
-                header={<div className="now-playing">{TRACKS[currentTrack].title}</div>}
+                autoPlayAfterSrcChange={true}
+                header={
+                    <div className="now-playing">
+                        {TRACKS[currentTrack].title}
+                    </div>
+                }
                 volume={0.5}
                 onEnded={playNext}
                 onClickNext={playNext}
                 showSkipControls
-                onClickPrevious={() => setCurrentTrack((i) => (i - 1 + TRACKS.length) % TRACKS.length)}
-            />
+                onClickPrevious={() =>
+                    setCurrentTrack((i) => (i - 1 + TRACKS.length) % TRACKS.length)
+    }
+/>
             <ul className="playlist">
                 {TRACKS.map((track, index) => (
                     <li

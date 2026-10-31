@@ -1,4 +1,6 @@
+
 .container {
+    min-height: 100vh;
     background-image: url("../assets/wallpaper.png");
     background-size: cover;
     background-position: center;
@@ -8,35 +10,67 @@
     box-sizing: border-box;
 }
 
-
-.members-title {
-    font-family: "Cinzel", "Georgia", serif;
-    color: #d4af37;
-    letter-spacing: 0.1em;
-    text-align: center;
-    font-size: 30px;
-}
-
-
-
+/* Desktop */
 .members {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-    max-width: 1000px;
+    gap: 35px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 24px;
 }
 
 .members img {
     width: 100%;
-    aspect-ratio: 1 /1;
+    aspect-ratio: 1 / 1;
     object-fit: contain;
     border-radius: 12px;
     display: block;
     transition: transform 0.3s ease;
     border: 2px solid #d4af37;
-    border-radius: 12px;
-    box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
-    
+}
+
+.members img:hover {
+    transform: scale(1.05);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px 15px;
+    }
+
+    .members {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        padding: 15px;
+    }
+}
+
+/* Mobiili */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 10px;
+    }
+
+    .members {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .members img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        border-radius: 10px;
+        border-width: 2px;
+    }
+}
+
+/* Erittäin pienet puhelimet */
+@media (max-width: 350px) {
+    .members {
+        grid-template-columns: 1fr;
+        max-width: 280px;
+    }
 }
