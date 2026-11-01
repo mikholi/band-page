@@ -14,8 +14,8 @@ const bandMembers = [
         id: 1,
         name: "Matteo",
         image: matteo,
-        role: "Singer",
-        bio: "Kirjota myöhemmin"
+        role: "SINGER",
+        bio: "Blessed with fierce and beautiful voice where every melody tells a tale and every battle leaves a mark upon eternity. His vocals soars like a eagle in the sky, flying above the Kingdoms forgotten, towards to Forgotten Shores. "
 
     },
 
@@ -23,8 +23,8 @@ const bandMembers = [
         id: 2,
         name: "Gabriel",
         image: gabriel,
-        role: "Bass",
-        bio: "Kirjoita myöhemmin",
+        role: "BASS",
+        bio: "The keeper of the deepest tones. With his bass, he commands the heartbeat of Mythus Aeternus. Like a distant rumble of and approaching storm, his sound gives strengh and courage to those who still stand against the darkness. ",
 
     },
 
@@ -32,16 +32,16 @@ const bandMembers = [
         id: 3,
         name: "Juliana",
         image: juliana,
-        role: "Singer",
-        bio: "Kirjoita myöhemmin",
+        role: "SINGER",
+        bio: "Voice of and angel and blessed with ancient powers. Her powerful vocals carry the sorrow of fallen kingdoms, the fury of ancient battles and hopes of those who refuse to surrender.",
     },
 
     {
         id: 4,
         name: "Lorenzo",
         image: lorenzo,
-        role: "Guitar",
-        bio: "Kirjoita myöhemmin",
+        role: "GUITAR",
+        bio: "With fingers moving faster than eye, Lorenzo commands the strings like a master of ancient magic. Through blazing solos, lightning-fast arpeggios he unleashes storm of melodies that cuts through every foe.",
 
     },
 
@@ -49,7 +49,7 @@ const bandMembers = [
         id: 5,
         name: "Luciano",
         image: luciano,
-        role: "Keyboards",
+        role: "KEYBOARDS",
         bio: "Kirjoita myöhemmin",
     },
 
