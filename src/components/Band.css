@@ -10,6 +10,15 @@
     box-sizing: border-box;
 }
 
+.member-card {
+    background: transparent;
+    border: none;
+    padding: 0;
+    outline: none;
+    box-shadow: none;
+    appearance: none;
+}
+
 .members-title {
     font-size: 50px;
     font-family: "Cinzel", "Georgia", serif;
@@ -30,16 +39,19 @@
 .members img {
     width: 100%;
     aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 12px;
+    object-fit: contain;
     display: block;
-    transition: transform 0.3s ease;
+    background: #111;
     border: 2px solid #d4af37;
-    background: transparent;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .members img:hover {
-    transform: scale(1.05);
+    transform: scale(1.04);
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.5);
 }
 
 /* Tablet */
