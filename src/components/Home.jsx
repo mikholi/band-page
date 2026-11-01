@@ -9,7 +9,7 @@ function Home () {
     return (
         <div className="container">
             <img className="band-pose" src={bandPose}></img>
-            <div className="band-description"><b>Enter the world of Mythus Aeternus.</b>
+            <div className="band-description"><b>ENTER THE WORLD OF MYTHUS AERTERNUS.</b>
             <p></p>
 A world of ancient legends, forgotten kingdoms and battles fought beneath eternal skies.
 Combining powerful metal riffs, soaring melodies and cinematic fantasy storytelling, Mythus Aeternus creates music for those who dare to walk beyond the known.<p>

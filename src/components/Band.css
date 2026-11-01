@@ -10,6 +10,13 @@
     box-sizing: border-box;
 }
 
+.members-title {
+    font-size: 50px;
+    font-family: "Cinzel", "Georgia", serif;
+    color: #d4af37;
+
+}
+
 /* Desktop */
 .members {
     display: grid;
@@ -23,11 +30,12 @@
 .members img {
     width: 100%;
     aspect-ratio: 1 / 1;
-    object-fit: contain;
+    object-fit: cover;
     border-radius: 12px;
     display: block;
     transition: transform 0.3s ease;
     border: 2px solid #d4af37;
+    background: transparent;
 }
 
 .members img:hover {

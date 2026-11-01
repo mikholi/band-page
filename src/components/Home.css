@@ -21,8 +21,22 @@
     color: #d4af37;
     letter-spacing: 0.1em;
     text-align: center;
+    border-color: #d4af37;
+    border: 2px solid #d4af37;
+    background-color: black;
+    border-radius: 10px;
+
 }
 
+.band-description b {
+    display: inline-block;
+    padding-top: 20px;
+}
+
+.band-description p {
+    padding: 10px;
+    padding-bottom: 10px;
+}
 
 .band-pose {
     max-width: 700px;
