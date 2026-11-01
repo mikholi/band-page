@@ -24,7 +24,7 @@ const bandMembers = [
         name: "Gabriel",
         image: gabriel,
         role: "BASS",
-        bio: "The keeper of the deepest tones. With his bass, he commands the heartbeat of Mythus Aeternus. Like a distant rumble of and approaching storm, his sound gives strengh and courage to those who still stand against the darkness. ",
+        bio: "The keeper of the deepest tones. With his bass, he commands the heartbeat of Mythus Aeternus. Like a distant rumble of an approaching storm, his sound gives strengh and courage to those who still stand against the darkness. ",
 
     },
 
@@ -50,15 +50,15 @@ const bandMembers = [
         name: "Luciano",
         image: luciano,
         role: "KEYBOARDS",
-        bio: "Kirjoita myöhemmin",
+        bio: "From the depths of ancient kingdoms, Luciano summons the sounds of forgotten worlds. With his keyboards, he weaves grand orchestral melodies and majestic harmonies.",
     },
 
     {
         id: 6,
         name: "Luigi",
         image: luigi,
-        role: "Drums",
-        bio: "Kirjoita myöhemmin",
+        role: "DRUMS",
+        bio: "When the armies of darkness march and the earth trembles beneath their feet, Luigi stands as the keeper of the battle rhythm. He is one man's unstoppable army, thunderous beats and relentless power, which moves forward like and unstoppable army.",
     },
 ]
 
