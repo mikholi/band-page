@@ -58,7 +58,7 @@ const bandMembers = [
         name: "Luigi",
         image: luigi,
         role: "DRUMS",
-        bio: "When the armies of darkness march and the earth trembles beneath their feet, Luigi stands as the keeper of the battle rhythm. He is one man's unstoppable army, thunderous beats and relentless power, which moves forward like and unstoppable army.",
+        bio: "When the armies of darkness march and the earth trembles beneath their feet, Luigi stands as the keeper of the battle rhythm. He is one man's unstoppable army, thunderous beats and relentless power, which moves forward like an unstoppable army.",
     },
 ]
 
