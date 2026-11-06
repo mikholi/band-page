@@ -6,7 +6,7 @@ function MemberModal({member, onClose}) {
 
 
     return (
-        <div className="modal-overlay" onClick={onclose}>
+        <div className="modal-overlay" onClick={onClose}>
             <div
                 className="member-modal"
                 role="dialog"

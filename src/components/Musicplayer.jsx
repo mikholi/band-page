@@ -3,51 +3,23 @@ import "react-h5-audio-player/lib/styles.css";
 import "./Musicplayer.css";
 import H5AudioPlayer from "react-h5-audio-player";
 import albumcover from '../assets/legend_of_esterial_pt1.png'
+import LYRICS from "../data/lyrics";
+import LyricsModal from "./LyricsModal";
+import showlyricsbutton from "../assets/showlyrics.png"
 
 const TRACKS = [
-    { 
-        title: "Intro", 
-        src: "/Intro.mp3",
-        lyrics: `In the beginning… there was balance.
-        Light… and shadow… bound as one.
-
-
-        But the Eternals…
-        they turned against themselves.
-
-
-        From divinity came division—
-        the pure… and the fallen.
-        Their war scorched the skies of Esterial,
-        and the cries of mortals filled the silence of the gods.
-
-
-        The darkness was cast out…
-        banished beyond the veil of time.
-
-
-        And for a thousand years…
-        the world believed it was over.
-
-        But shadows never die…
-        They wait.
-
-        Now… the darkness rises again.
-
-
-        What will become… of Esterial`
-    },
-    { title: "Tears of Eternals", src: "/Tears of Eternals.mp3" },
-    { title: "Chosen One", src: "/Chosen one.mp3" },    
-    { title: "Awaken", src: "/Awaken.mp3"},
-    {title: "Words in The Wind", src: "/Words in the Wind.mp3"},
-    {title: "The Seeking", src: "/The Seeking.mp3"},
-    {title: "The Trial", src:"/The Trial.mp3"},
-    {title: "Warrior's Cry", src:"/WarriorsCry.mp3"},
-    {title: "Dwarves of Teramdir", src:"/Dwarves of the Teramdir.mp3"},
-    {title: "The Final Battle", src: "/The Final Battle.mp3"},
-    {title: "Victorious", src:"/Victorious.mp3"},
-    {title: "Farewell...", src:"/Farewell.mp3"},
+    { id: "intro", title: "Intro", src: "/Intro.mp3",},
+    { id: "tearsOfEternals",title: "Tears of Eternals", src: "/Tears of Eternals.mp3" },
+    { id: "chosenOne",title: "Chosen One", src: "/Chosen one.mp3" },    
+    { id: "awaken", title: "Awaken", src: "/Awaken.mp3"},
+    {id: "wordsInTheWind", title: "Words in The Wind", src: "/Words in the Wind.mp3"},
+    {id: "theSeeking", title: "The Seeking", src: "/The Seeking.mp3"},
+    {id: "theTrial", title: "The Trial", src:"/The Trial.mp3"},
+    {id: "warriorsCry", title: "Warrior's Cry", src:"/WarriorsCry.mp3"},
+    {id: "dwarvesOfTeramdir", title: "Dwarves of Teramdir", src:"/Dwarves of the Teramdir.mp3"},
+    {id: "theFinalBattle", title: "The Final Battle", src: "/The Final Battle.mp3"},
+    {id: "victorious", title: "Victorious", src:"/Victorious.mp3"},
+    {id: "farewell", title: "Farewell...", src:"/Farewell.mp3"},
 ];
 
 function MusicPlayer() {
@@ -68,6 +40,7 @@ function MusicPlayer() {
     };
 
     const track = TRACKS[currentTrack];
+    const lyrics = LYRICS[track.id];
     return (
     <div className="container">
         <div className="container-musicplayer">
@@ -88,8 +61,18 @@ function MusicPlayer() {
                 
                 onClickPrevious={playPrevious}
                 showSkipControls
+                
+                
     
 />
+    <button 
+        className="show-lyrics-button"
+        type="button"
+        onClick={() => setShowLyrics(true)}
+    >
+        {/* <img src={showlyricsbutton}></img> */}
+                    
+    </button>
            <ul className="playlist">
                     {TRACKS.map((track, index) => (
                         <li
@@ -105,34 +88,11 @@ function MusicPlayer() {
                         </li>
                     ))}
                 </ul>
-
-                {/* Lyrics section */}
-
-                <div className="lyrics-section">
-
-                    <button
-                        className="lyrics-button"
-                        onClick={() => setShowLyrics(!showLyrics)}
-                    >
-                        {showLyrics ? "HIDE LYRICS" : "SHOW LYRICS"}
-                    </button>
-
-                    {showLyrics && (
-                        <div className="lyrics-container">
-
-                            <h2>{track.title}</h2>
-
-                            {track.lyrics ? (
-                                <p>{track.lyrics}</p>
-                            ) : (
-                                <p>No lyrics available for this track.</p>
-                            )}
-
-                        </div>
-                    )}
-
-                </div>
-
+                <LyricsModal
+                    title={track.title}
+                    lyrics={showLyrics ? lyrics : null}
+                    onClose={() => setShowLyrics(false)}
+                />
             </div>
         </div>
     );
