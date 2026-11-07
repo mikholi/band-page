@@ -38,6 +38,14 @@
     border-radius: 6px;
     box-shadow: none;
     padding: 15px 20px;
+    clip-path: polygon(
+        5% 0,
+        95% 0,
+        100% 50%,
+        95% 100%,
+        5% 100%,
+        0 50%
+    );
 }
 
 .embed-player .rhap_time {
@@ -99,6 +107,7 @@
     max-height: 260px;
     overflow-y: auto;
     background-color: #0b0b0f;
+    
 }
 
 .playlist-item {
@@ -122,4 +131,31 @@
     background-color: #3a2e12;
     color: #d4af37;
     font-weight: 700;
+}
+
+.show-lyrics-button {
+    position: relative;
+    font-family: "Cinzel", "Georgia", serif;
+    color: #d4af37;
+    border-color: #0b0b0f;
+    background: linear-gradient(180deg, #292016, #080706);
+    text-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+    box-shadow: 
+        0 0 10px rgba(212, 175, 55, 0.25),
+        inset 0 0 12px rgba(212, 175, 55, 0.15);
+    cursor: crosshair;
+    transition: all 0.3s ease;
+    clip-path: polygon(
+        5% 0,
+        95% 0,
+        100% 50%,
+        95% 100%,
+        5% 100%,
+        0 50%
+    );
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    padding: 14px 40px;
+    border-radius: 12px;
 }

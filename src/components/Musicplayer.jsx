@@ -70,8 +70,7 @@ function MusicPlayer() {
         type="button"
         onClick={() => setShowLyrics(true)}
     >
-        {/* <img src={showlyricsbutton}></img> */}
-                    
+        SHOW LYRICS            
     </button>
            <ul className="playlist">
                     {TRACKS.map((track, index) => (
