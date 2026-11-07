@@ -3,7 +3,7 @@
 const LYRICS = {
 
     intro: 
-`In the beginning… there was balance.
+`*In the beginning… there was balance.
 Light… and shadow… bound as one.
 
 
@@ -25,12 +25,12 @@ And for a thousand years…
 the world believed it was over.
 
 But shadows never die…
-They wait.
+They wait.*
 
-Now… the darkness rises again.
+**Now… the darkness rises again**.
 
 
-What will become… of Esterial`,
+**What will become… of Esterial**`,
 
     tearsOfEternals: 
 `[Verse 1]
@@ -52,18 +52,18 @@ The flower fields of Iramenor fading away
 
 [Chorus]
 
-Where are the ones who once ruled this land?
+**Where are the ones who once ruled this land?
 Led the people with helping hand!
 Is there way to get back how things were before?
 Will the evil reign once more?
-Oh gods, send us a sign!
+Oh gods, send us a sign!**
 
 [Verse 2]
 
 Mighty King on his final breaths
 Surrounded by the wise old men
-Lowering voice he says the last words
-”Seek for the Sword of Lords”
+Lowering voice he says the last words:
+*Seek for the Sword of Lords*
 Pain is gone from his face finally
 Eternal peace now awaits 
 Only grief and sadness waits
@@ -77,13 +77,13 @@ The flower fields of Iramenor fading away
 
 [Chorus]
 
-Where are the ones who once ruled this land?
+**Where are the ones who once ruled this land?
 Led the people with helping hand!
 Is there way to get back how things were before?
 Will the evil reign once more?
-Oh gods, send us a sign!
+Oh gods, send us a sign!**
 
-[Guitar and keyboard solo]
+
 
 [Pre-chorus]
 
@@ -94,11 +94,11 @@ The flower fields of Iramenor fading away
 
 [Chorus]
 
-Where are the ones who once ruled this land?
+**Where are the ones who once ruled this land?
 Led the people with helping hand!
 Is there way to get back how things were before?
 Will the evil reign once more?
-Oh gods, send us a sign`,
+Oh gods, send us a sign**`,
     chosenOne:
 `[Verse 1]
 
@@ -120,21 +120,21 @@ To a dream she clinge
 
 [Chorus]
 
-Tears falling from the eyes
+**Tears falling from the eyes
 As the clouds are passing the skies
 Teardrops on the floor
 She’s holding his hand once more
-Even though it’s just a mere memory
+Even though it’s just a mere memory**
 
-[Emotional guitar solo]
+
 
 [Chorus]
 
-Tears falling from the eyes
+**Tears falling from the eyes
 As the clouds are passing the skies
 Teardrops on the floor
 She’s holding his hand once more
-Even though it’s just a mere memory
+Even though it’s just a mere memory**
 
 [Outro]
 
@@ -162,10 +162,10 @@ Hear my roaring once more!!!
 
 [Chorus]
 
-I shall rise on these wings again
+**I shall rise on these wings again
 Eternals, your time has come to an end!
 Forevermore I suffered in this hell
-Humans, you shall die and yell!
+Humans, you shall die and yell!**
 
 [Verse 2]
 
@@ -182,10 +182,10 @@ Hear my roar once more
 
 [Chorus]
 
-I shall rise on these wings again
+**I shall rise on these wings again
 Eternals, your time has come to an end!
 Forevermore I suffered in this hell
-Humans, you shall die and yell!!
+Humans, you shall die and yell!!**
 
 
 [Outro]
@@ -197,10 +197,10 @@ By our blades
 
 [Chorus]
 
-I shall rise on these wings again
+**I shall rise on these wings again
 Eternals, your time has come to an end!
 Forevermore I suffered in this hell
-Humans, you shall die and yell!!`,
+Humans, you shall die and yell!!**`,
     wordsInTheWind:
 `[Verse 1]
 
@@ -214,25 +214,25 @@ The silence answers back without a sound
 A fading echo fills his ears
 Anything can’t keep away the tears
 
-[Spoken female words]
-”Remember our promise Aldric? In the times of despair and grief, the wind shall carry my voice to you, my love..
-Don’t weep for me, I shall always be with you, even that your voyage keeps us apart, my heart still beats only for you”
+
+*Remember our promise Aldric? In the times of despair and grief, the wind shall carry my voice to you, my love..
+Don’t weep for me, I shall always be with you, even that your voyage keeps us apart, my heart still beats only for you*
 
 [Chorus]
 
-Through the years of everlasting love
+**Through the years of everlasting love
 Not even miles between can’t tear us apart
 I will heed your call, Esterial will not fall
-Together we will stand, united hand in hand
+Together we will stand, united hand in hand**
 
-[Violin solo]
+
 
 [Chorus]
 
-Through the years of everlasting love
+**Through the years of everlasting love
 Not even miles between can’t tear us apart
 I will heed your call, Esterial will not fall
-Together we will stand, united hand in hand`,
+Together we will stand, united hand in hand**`,
     theSeeking:
 `[Verse 1]
 
@@ -252,46 +252,45 @@ Until we get closer
 
 [Chorus]
 
-Seek the sword, find the light
+**Seek the sword, find the light
 Leave all worries behind
 Ride the plains and keep your eyes peeled
 Even though the task is tough
 And our minds can get rough
-Sword of Lords I shall find you
+Sword of Lords I shall find you**
 
-[Guitar solo]
+
 
 [Chorus]
 
-Seek the sword, find the light
+**Seek the sword, find the light
 Leave all worries behind
 Ride the plains and keep your eyes peeled
 Even though the task is tough
 And our minds can get rough
-Sword of Lords I shall find you`,
+Sword of Lords I shall find you**`,
     theTrial:
-`[Female spoken intro — calm, mystical, emotional]
+`
 
-Oh, one of the wisest,
+*Oh, one of the wisest,
 Darkness is rising from the East,
 The fate of Esterial is at stake.
 The Sword of Lords I must find,
 And banish the evil that is upon us.
 Please help my people,
 Our faith and spirit are strong,
-We are not ready to see our land crumble.
+We are not ready to see our land crumble.*
 
-[Male narrator — deep and ancient voice]
 
-So, the Queen of Esterial
+*So, the Queen of Esterial
 Has finally found the place where legends lie.
 I have heard your wish.
 But to achieve what you seek,
 You must prove that you are worthy.
 Come, my child,
-Let us witness your true strength.
+Let us witness your true strength.*
 
-[Verse 1 — female vocals]
+[Verse 1]
 
 Light flashes before Erador’s eyes
 She watches as the sparkles fly
@@ -310,9 +309,9 @@ Rocks falling from the walls
 What awaits her there
 Only time will tell
 
-[Chorus — powerful female vocals]
+[Chorus]
 
-Step by step my goal comes closer
+**Step by step my goal comes closer
 I won’t rest until this is over
 Answers to my prayers lie within
 There is so much more to win
@@ -320,7 +319,7 @@ There is so much more to win
 Step by step my path grows clearer
 Through the darkness drawing nearer
 Destiny calls from deep inside
-Now the light shall be my guide
+Now the light shall be my guide**
 
 [Verse 2]
 
@@ -334,7 +333,7 @@ Glimmering flashes pierce the dark
 “Come closer, child,
 And touch the altar’s scars.”
 
-[Male narrator — dramatic]
+
 
 By voices of thunder,
 The altar starts to shake!
@@ -351,9 +350,9 @@ To gather the fallen forces of light
 And prepare for the final battle
 Against the evil Temnerak!
 
-[Epic Final Chorus — full orchestra and choir]
+[Final Chorus]
 
-Step by step my goal comes closer
+**Step by step my goal comes closer
 I won’t rest until this is over
 Answers to my prayers lie within
 There is so much more to win
@@ -361,16 +360,15 @@ There is so much more to win
 Step by step my path grows clearer
 Through the darkness drawing nearer
 Destiny calls from deep inside
-Now the light shall be my guide
+Now the light shall be my guide**
 
-[Finale — choir and female vocals]
 
-The Sword of Lords now shines forever
+
+**The Sword of Lords now shines forever
 Hope will die no more
 Esterial shall stand together
-Stronger than before
+Stronger than before**
 
-[Outro — female whisper]
 
 The darkness falls...
 But so shall we rise.`,
@@ -394,12 +392,12 @@ We ride for hope and together we say
 
 [Chorus]
 
-WITH OUR FRIENDS TOGETHER SIDE BY SIDE
+**WITH OUR FRIENDS TOGETHER SIDE BY SIDE
 WE HAVE NOTHING TO FEAR EVERYTHINGS CLEAR
 WE SHOULD HAVE NOTHING TO HIDE
 WE RIDE TOWARDS OUR DESTINY 
 WE ARE THE CHOSEN ONES 
-YOU CAN HEAR THE WARRIORS CRY!!!
+YOU CAN HEAR THE WARRIORS CRY!!!**
 
 [Verse 2]
 
@@ -418,25 +416,25 @@ We ride for hope and together we say
 
 [Chorus]
 
-WITH OUR FRIENDS TOGETHER SIDE BY SIDE
+**WITH OUR FRIENDS TOGETHER SIDE BY SIDE
 WE HAVE NOTHING TO FEAR EVERYTHINGS CLEAR
 WE SHOULD HAVE NOTHING TO HIDE
 WE RIDE TOWARDS OUR DESTINY 
 WE ARE THE CHOSEN ONES 
-YOU CAN HEAR THE WARRIORS CRY!!!
+YOU CAN HEAR THE WARRIORS CRY!!!**
 
-|Guitar and keyboard solo]
+
 
 [Chorus]
 
-WITH OUR FRIENDS TOGETHER SIDE BY SIDE
+**WITH OUR FRIENDS TOGETHER SIDE BY SIDE
 WE HAVE NOTHING TO FEAR EVERYTHINGS CLEAR
 WE SHOULD HAVE NOTHING TO HIDE
 WE RIDE TOWARDS OUR DESTINY 
 WE ARE THE CHOSEN ONES 
-YOU CAN HEAR THE WARRIORS CRY!!!`,
+YOU CAN HEAR THE WARRIORS CRY!!!**`,
     dwarvesOfTeramdir:
-`[Acoustic intro]
+`
 
 Mountains of Teramdir
 Vast mountainslopes near the clouds
@@ -460,14 +458,12 @@ The call, of the Ancient Eternals
 
 [Chorus]
 
-Mithril forged in the  forgotten flames
+**Mithril forged in the  forgotten flames
 They will be used in the hands of heroes by new names
 History will be written once again
-Our youth and their children will remember this day
+Our youth and their children will remember this day**
 
-[Guitar and keyboard solo]
 
-[Outro]
 
 Fate of Esterial we hold it by our hands
 The evil Dragon Temnerak will die by our deeds
@@ -475,60 +471,57 @@ After that it is time for brighter future which we shall greet
 
 [Chorus]
 
-Mithril forged in the  forgotten flames
+**Mithril forged in the  forgotten flames
 They will be used in the hands of heroes by new names
 History will be written once again
-Our youth and their children will remember this day`,
+Our youth and their children will remember this day**`,
     theFinalBattle:
-`[Acoustic verse]
+`
 
 Battle raging in the plains of Iramenor
 Daylight is fading to grey
 Erador looking to the sky
-”Is there way to win this fight”
+*Is there way to win this fight*
 Gathering her forces she loudly screams
-”Today is the day of reckoning, we shall conquer our land back from Temnerak and followers of his!”
+*Today is the day of reckoning, we shall conquer our land back from Temnerak and followers of his!*
 
-[Emotional guitar solo]
+
 
 [Verse 1] 
 
 Sword of Lords shining in the last glimmers of light
 As they march on to this last eternal fight
 Hordes of Chaos notice the Queen
-”Bring me the head of hers to me!”
+*Bring me the head of hers to me!*
 Blood flows, enemies force grow
 But human spirit shall rise again
 
 [Chorus]
 
-Final battle of Esterial is at hand
+**Final battle of Esterial is at hand
 Time to get rid of the evil from this land
 Humans, elves dwarves unite
 Our spirits shall the flame ignite
 Eternals may have been gone
-This task is ours to won!
+This task is ours to won!**
 
 [Verse 2]
 
 Erador rides her horse through the fiends
 Slicing and carving her blade of their skin
 As she gazes up to sky she gasp for awhile
-”TEMNERAK APPROACH!” she screams
+*TEMNERAK APPROACH!* she screams
 Fire spreads through the chaotic battlefield
 
 [Chorus]
 
-Final battle of Esterial is at hand
+**Final battle of Esterial is at hand
 Time to get rid of the evil from this land
 Humans, elves dwarves unite
 Our spirits shall the flame ignite
 Eternals may have been gone
-This task is ours to won!
+This task is ours to won!**
 
-[Guitar and keyboard solo]
-
-[Emotional Outro]
 
 No more Queen, no more hope for this land
 Erador met her fate by Temnerak’s hand
@@ -536,21 +529,21 @@ Sword of Lords lies by her bloody corpse
 
 [Chorus]
 
-Gone is our beautiful Queen
+**Gone is our beautiful Queen
 Fate was very horrible for Thee
 The glow of your eyes are forever gone
-Now you shall be one with The Sun`,
+Now you shall be one with The Sun**`,
     victorious:
-`[Spoken speech]
+`
 
-Long have I waited for this moment
+*Long have I waited for this moment
 My dearest Erador, words came to me 
 With the breath of the wind
 Many miles were between us
 Now we will be together again
 Our land is in turmoil
 Your shout for aid has been heard
-But it shall be free once more!
+But it shall be free once more!*
 
 [Verse 1]
 
@@ -567,12 +560,12 @@ How can be any hope found?
 
 [Chorus] 
 
-Eternals! Are you watching us fall?
+**Eternals! Are you watching us fall?
 Or have you turned your backs on us all?
 We won’t fade into dust and decay
 We’ll tear this cursed cycle away!
 No more hiding beyond the divine
-We rise, we fight — this world is mine
+We rise, we fight — this world is mine**
 
 [Verse 2]
 
@@ -585,42 +578,38 @@ He raises the sword and point it to the wyrm
 
 [Chorus] 
 
-Eternals! Are you watching us fall?
+**Eternals! Are you watching us fall?
 Or have you turned your backs on us all?
 We won’t fade into dust and decay
 We’ll tear this cursed cycle away!
 No more hiding beyond the divine
-We rise, we fight — this world is mine
+We rise, we fight — this world is mine**
 
-[Outro spoken words]
 
-Fiery battle between a man and black dragon
+*Fiery battle between a man and black dragon
 Clash of steel agaisnt the fiery foe
 After awhile all is quiet
 Blood gushes from Temnerak’s black head
 Knight rises victorious, raises the Sword of Lords to the skies and yells
-”The plaque of this land is gone, bond between humans, elves and dwarves has won!”
-
-[Emotional slow melodic guitar solo and piano solo]
+”The plaque of this land is gone, bond between humans, elves and dwarves has won!*
 
 
-[Final Chorus very epic] 
 
-Eternals, hear us calling your name
+
+[Final Chorus] 
+
+**Eternals, hear us calling your name
 Through the ashes, through the fire and flame
 You may leave us, but we still remain
 We will rise from the sorrow and pain
 No more silence, no more unseen chains
-We are the storm that breaks the reign!`,
+We are the storm that breaks the reign!**`,
     farewell:
-`[Spoken words]
-
-After fierce battle, there is only silence…
+`*After fierce battle, there is only silence…
 Dust and ashes block the rays of the evening sun…
 Everything is covered with reddish glow…
-Aldric watches around in disbelief and notices Erador’s body near the Temnerak’s dead corpse…
+Aldric watches around in disbelief and notices Erador’s body near the Temnerak’s dead corpse…*
 
-[Emotional piano intro]
 
 [Verse 1]
 
@@ -642,17 +631,17 @@ But all I hear is echoes destroyed
 
 [Chorus]
 
-I won’t let your name fade into the dark
+**I won’t let your name fade into the dark
 You are the fire inside my heart
 Though you fell where heroes lie
 Your voice will never truly die
 Through blood and grief I carry on
-In your name — the war is won
+In your name — the war is won**
 
-[Outro spoken words]
 
-So ends the tale of Esterial, peace was won, but what was the cost?
-Beauty of the land now rests in eternal peace, is it truly over, and what the future may hold for this land…`,
+
+*So ends the tale of Esterial, peace was won, but what was the cost?
+Beauty of the land now rests in eternal peace, is it truly over, and what the future may hold for this land…*`,
 }
 
 

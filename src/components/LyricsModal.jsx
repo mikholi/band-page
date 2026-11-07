@@ -1,6 +1,18 @@
 import React from "react";
 import "./LyricsModal.css"
 
+// **teksti** -> lihavoitu, *teksti* -> kursiivi
+function formatLyrics(text) {
+    return text.split(/(\*\*[\s\S]+?\*\*|\*[\s\S]+?\*)/g).map((part, i) => {
+        if (part.startsWith("**") && part.endsWith("**")) {
+            return <strong key={i}>{part.slice(2, -2)}</strong>;
+        }
+        if (part.startsWith("*") && part.endsWith("*") && part.length > 1) {
+            return <em key={i}>{part.slice(1, -1)}</em>;
+        }
+        return part;
+    });
+}
 
 function LyricsModal({lyrics,title, onClose}) {
     if (!lyrics) return null;
@@ -26,7 +38,7 @@ function LyricsModal({lyrics,title, onClose}) {
                 </button>
                 <div className="lyrics-text">
                         <h2 id="modal-title">{title}</h2>
-                        <p>{lyrics}</p>
+                        <p>{formatLyrics(lyrics)}</p>
                 </div>
                 
             </div>
