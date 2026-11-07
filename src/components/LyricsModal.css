@@ -1,0 +1,52 @@
+
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 1000;
+}
+
+
+.lyrics-modal {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    width: 100%;
+    max-width: 650px;
+    padding: 30px;
+
+    background-image: url("../assets/wallpaper.png");
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 16px;
+
+    box-shadow: 0 0 30px rgba(112, 68, 165, 0.3);
+
+    animation: modalAppear 0.25s ease;
+}
+
+
+
+.lyrics-text {
+    width: 100%;
+    max-height: 75vh;
+    overflow-y: auto;
+    line-height: 1.7;
+    color: #d4af37;
+    text-align: center;
+    font-family: "Cinzel", "Georgia", serif;
+}
+
+.lyrics-text p {
+    white-space: pre-line; /* näyttää lyrics.js:n rivinvaihdot ja tyhjät rivit */
+}
